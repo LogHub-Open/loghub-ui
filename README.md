@@ -1,3 +1,5 @@
+> **Repositório arquivado.** Este projeto agora vive em [LogHub-Open/loghub](https://github.com/LogHub-Open/loghub), na pasta `ui/`, com o histórico completo. Abra issues e PRs lá.
+
 <div align="center">
 
 # 🌐 LogHub UI
